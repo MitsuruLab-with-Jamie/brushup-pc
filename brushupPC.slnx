@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="brushupPC/brushupPC.vcxproj" Id="c316dffe-5664-450b-8671-a589019f059a" />
+</Solution>
